@@ -106,7 +106,13 @@ Leading the shift towards **security-integrated cloud transformations** where:
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdul-hubbali&show_icons=true&theme=dark)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=abdul-hubbali&show_icons=true&theme=dark)
+
+---
+
+## 📅 Activity Graph
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abdul-hubbali&theme=github-dark)
 
 ---
 
