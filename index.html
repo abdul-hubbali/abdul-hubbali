@@ -1,439 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Abdul Hubbali — DevSecOps Engineer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdul Hubbali, DevSecOps Engineer</title>
+  <meta name="description" content="DevSecOps Engineer and Microsoft Certified Expert building secure, automated cloud architectures on Azure, AWS and Kubernetes.">
+  <script>
+    (function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
+    document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    var seen;try{seen=sessionStorage.getItem('hello')}catch(e){}
+    if(!seen&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro')})();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="hello" id="hello" aria-hidden="true"></div>
 
-  <!-- Theme Toggle -->
-  <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-    <span class="theme-toggle-icon" id="themeIcon">🌙</span>
-  </button>
-
-  <!-- Loading Screen -->
-  <div class="loading-screen" id="loadingScreen">
-    <div class="hello-cloud" id="helloCloud"></div>
-    <div class="loading-bar-wrap">
-      <div class="loading-bar">
-        <div class="loading-progress"></div>
-      </div>
+  <nav class="wrap">
+    <div class="links">
+      <a href="#credentials">Credentials</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">What I do</a>
+      <button id="theme" type="button"></button>
     </div>
-  </div>
+  </nav>
 
-  <div class="page">
-
-    <!-- Hero -->
+  <main class="wrap" id="top">
     <header class="hero">
       <div>
-        <div class="hero-badge">Open to senior roles</div>
         <h1>Abdul Hubbali</h1>
-        <p class="hero-desc">
-          DevSecOps Engineer &amp; Microsoft Certified Expert building secure,
-          automated cloud architectures on Azure, AWS &amp; Kubernetes.
-        </p>
-        <div class="hero-actions">
-          <a href="https://github.com/abdul-hubbali" target="_blank" class="btn btn-primary">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/abdul-hubbali" target="_blank" class="btn btn-secondary">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            LinkedIn
-          </a>
+        <p class="lead">DevSecOps Engineer and Microsoft Certified Expert building secure, automated cloud architectures on Azure, AWS and Kubernetes</p>
+        <div class="actions">
+          <a class="btn primary" href="https://www.linkedin.com/in/abdul-hubbali" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+          <a class="btn" href="https://github.com/abdul-hubbali" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>GitHub</a>
         </div>
+        <p class="meta">Open to senior roles</p>
       </div>
-      <div class="stat-strip">
-        <div class="stat-item" onclick="openPlatformsPopup()" style="cursor: pointer;">
-          <div class="stat-number">2</div>
-          <div class="stat-label">Cloud Platforms</div>
-        </div>
-        <div class="stat-item" onclick="openCertificationsPopup()" style="cursor: pointer;">
-          <div class="stat-number">2</div>
-          <div class="stat-label">Professional Certifications</div>
-        </div>
-      </div>
+      <div class="figure big" data-figure="slow" data-label="Crates passing through a gate on a conveyor belt, like builds passing a security gate" data-play></div>
     </header>
 
-    <!-- About -->
-    <div class="section-heading">About</div>
-    <div class="grid grid-2">
-      <div class="card">
-        <div class="card-label">Profile</div>
-        <p>Specialising in designing and deploying scalable, automated, and secure cloud solutions that accelerate software delivery. Security is integrated at every stage of the SDLC — not as an afterthought.</p>
-        <p style="margin-top:0.8rem;">Long-term goal: advance into a <strong style="color:var(--text)">DevSecOps Architect</strong> or <strong style="color:var(--text)">Cloud Security Architect</strong> role, leading secure cloud transformations at enterprise scale.</p>
+    <section>
+      <h2>About</h2>
+      <div>
+        <p>Specialising in designing and deploying scalable, automated and secure cloud solutions that accelerate software delivery. Security is integrated at every stage of the SDLC, not as an afterthought.</p>
+        <p>Long-term goal: advance into a DevSecOps Architect or Cloud Security Architect role, leading secure cloud transformations at enterprise scale.</p>
+        <ul class="focus" aria-label="Focus areas"><li>Cloud Security Posture Mgmt</li><li>Container Orchestration</li><li>CI/CD Pipelines</li><li>Infrastructure as Code</li><li>Threat Detection</li><li>Compliance Automation</li><li>SDLC Security Integration</li><li>Multi-Cloud Environments</li></ul>
       </div>
-      <div class="card">
-        <div class="card-label">Focus Areas</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">Cloud Security Posture Mgmt</span>
-          <span class="tag tag-green">Container Orchestration</span>
-          <span class="tag tag-green">CI/CD Pipelines</span>
-          <span class="tag tag-green">Infrastructure as Code</span>
-          <span class="tag tag-green">Threat Detection</span>
-          <span class="tag tag-green">Compliance Automation</span>
-          <span class="tag tag-green">SDLC Security Integration</span>
-          <span class="tag tag-green">Multi-Cloud Environments</span>
-        </div>
-      </div>
-    </div>
+    </section>
 
-    <!-- Credentials & Learning -->
-    <div class="section-heading">Credentials &amp; Learning</div>
+    <section id="credentials">
+      <h2>Credentials</h2>
+      <div>
+        <div class="certs">
+        <button class="cert" data-cert="az104">
+          <img src="logos/microsoft-certified-associate-badge.svg" alt="" width="72" height="72">
+          <span><strong>Azure Administrator Associate</strong><span class="meta">Microsoft Certified, AZ-104</span></span>
+        </button>
+        <button class="cert" data-cert="az400">
+          <img src="logos/microsoft-certified-expert-badge.svg" alt="" width="72" height="72">
+          <span><strong>DevOps Engineer Expert</strong><span class="meta">Microsoft Certified, AZ-400</span></span>
+        </button>
+        </div>
+        <h3>Courses completed</h3>
+        <ul class="courses">
+          <li><button data-course="anthropic-ai-fluency"><span>AI Fluency: Framework &amp; Foundations</span><span class="meta">Anthropic</span></button></li>
+          <li><button data-course="anthropic-claude-101"><span>Claude 101</span><span class="meta">Anthropic</span></button></li>
+          <li><button data-course="anthropic-claude-code"><span>Claude Code in Action</span><span class="meta">Anthropic</span></button></li>
+          <li><button data-course="coursera-python-dsa"><span>Python Data Structures</span><span class="meta">Coursera</span></button></li>
+          <li><button data-course="coursera-python-everybody"><span>Python for Everybody</span><span class="meta">Coursera</span></button></li>
+          </ul>
+      </div>
+    </section>
 
-    <!-- Tab Navigation -->
-    <div class="cert-tabs">
-      <button class="cert-tab active" onclick="switchTab('certifications')">Professional Certifications</button>
-      <button class="cert-tab" onclick="switchTab('courses')">Course Completion</button>
-    </div>
+    <section id="skills">
+      <h2>Technical skills</h2>
+      <dl class="skills">
+        <div><dt>Cloud Platforms</dt><dd><span>Microsoft Azure</span><span>AWS</span></dd></div>
+        <div><dt>DevOps Tools</dt><dd><span>Azure DevOps</span><span>Azure Pipelines</span><span>Azure Artifacts</span><span>GitHub</span><span>GIT</span></dd></div>
+        <div><dt>Scripting Languages</dt><dd><span>PowerShell</span><span>Bash</span></dd></div>
+        <div><dt>Containerization</dt><dd><span>Docker</span><span>Azure Kubernetes Service</span><span>Azure Container Registry</span></dd></div>
+        <div><dt>Version Control</dt><dd><span>GitHub</span><span>Azure Repos</span></dd></div>
+        <div><dt>Security Tools</dt><dd><span>Prisma Cloud</span><span>Qualys</span><span>CloudGuard</span><span>CheckMarx</span><span>CyberInt</span><span>Cortex Xpanse</span></dd></div>
+        <div><dt>Operating Systems</dt><dd><span>Windows Server</span><span>Linux Ubuntu</span><span>Azure Linux</span></dd></div>
+        <div><dt>Visualization Tools</dt><dd><span>Amazon QuickSight</span><span>Power BI</span></dd></div>
+        <div><dt>Monitoring &amp; Logging</dt><dd><span>Azure Monitor</span><span>Application Insights</span><span>Amazon CloudWatch</span><span>ELK Stack</span></dd></div>
+        </dl>
+    </section>
 
-    <!-- Certifications Tab -->
-    <div id="certifications" class="cert-tab-content active">
-      <div class="grid grid-2">
-        <div class="cert-card" onclick="openCert('az104')" role="button" tabindex="0" aria-label="View Azure Administrator Associate credential">
-          <div class="cert-badge-img">
-            <img src="logos/Microsoft.png" alt="Microsoft" />
-          </div>
-          <div class="cert-info">
-            <div class="cert-issuer">Microsoft Certified</div>
-            <div class="cert-name">Azure Administrator Associate</div>
-            <div class="cert-id">AZ-104</div>
-          </div>
+    <section id="work">
+      <h2>What I do</h2>
+      <div class="work">
+        <article>
+          <div class="figure" data-figure="padlock" data-label="A padlock that opens as the pointer approaches"></div>
+          <h3>Security-first architecture</h3>
+          <p>Secure-by-default cloud architectures with security controls at every stage of the SDLC and automated compliance and threat detection end to end</p>
+        </article>
+        <article>
+          <div class="figure" data-figure="format" data-label="Crooked lines that snap square under the pointer"></div>
+          <h3>Cloud infrastructure automation</h3>
+          <p>Scalable, resilient solutions on Azure and AWS using infrastructure as code for consistency, repeatability and cost optimisation</p>
+        </article>
+        <article>
+          <div class="figure" data-figure="cabinet" data-label="A rack of server blades that slide out"></div>
+          <h3>Containers and Kubernetes</h3>
+          <p>High-availability AKS clusters with network policies, RBAC, secure container registries and image scanning pipelines</p>
+        </article>
+        <article>
+          <div class="figure" data-figure="dish" data-label="A dish antenna that follows the pointer"></div>
+          <h3>Continuous monitoring</h3>
+          <p>CSPM solutions for real-time posture visibility, automated remediation and compliance reporting across multi-cloud environments</p>
+        </article>
         </div>
+    </section>
 
-        <div class="cert-card" onclick="openCert('az400')" role="button" tabindex="0" aria-label="View DevOps Engineer Expert credential">
-          <div class="cert-badge-img">
-            <img src="logos/Microsoft.png" alt="Microsoft" />
-          </div>
-          <div class="cert-info">
-            <div class="cert-issuer">Microsoft Certified</div>
-            <div class="cert-name">DevOps Engineer Expert</div>
-            <div class="cert-id">AZ-400</div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <section>
+      <h2>Vision</h2>
+      <ul class="vision"><li>Security is built in, not bolted on</li><li>Automation accelerates delivery without compromising safety</li><li>Organisations achieve compliance through intelligent design, not manual processes</li><li>Cloud platforms become the foundation for trusted, resilient enterprise systems</li></ul>
+    </section>
 
-    <!-- Courses Tab -->
-    <div id="courses" class="cert-tab-content">
-      <div class="course-cert-grid">
-        <div class="course-cert-card" onclick="openCourseCert('anthropic-ai-fluency')" role="button" tabindex="0">
-          <div class="course-cert-icon icon-anthropic">
-            <img src="logos/Anthropic.png" alt="Anthropic logo" />
-          </div>
-          <div class="course-cert-issuer">Anthropic</div>
-          <div class="course-cert-name">AI Fluency: Framework &amp; Foundations</div>
-        </div>
-
-        <div class="course-cert-card" onclick="openCourseCert('anthropic-claude-101')" role="button" tabindex="0">
-          <div class="course-cert-icon icon-anthropic">
-            <img src="logos/Anthropic.png" alt="Anthropic logo" />
-          </div>
-          <div class="course-cert-issuer">Anthropic</div>
-          <div class="course-cert-name">Claude 101</div>
-        </div>
-
-        <div class="course-cert-card" onclick="openCourseCert('anthropic-claude-code')" role="button" tabindex="0">
-          <div class="course-cert-icon icon-anthropic">
-            <img src="logos/Anthropic.png" alt="Anthropic logo" />
-          </div>
-          <div class="course-cert-issuer">Anthropic</div>
-          <div class="course-cert-name">Claude Code in Action</div>
-        </div>
-
-        <div class="course-cert-card" onclick="openCourseCert('coursera-python-dsa')" role="button" tabindex="0">
-          <div class="course-cert-icon icon-coursera">
-            <img src="logos/Coursera.png" alt="Coursera logo" />
-          </div>
-          <div class="course-cert-issuer">Coursera</div>
-          <div class="course-cert-name">Python Data Structures</div>
-        </div>
-
-        <div class="course-cert-card" onclick="openCourseCert('coursera-python-everybody')" role="button" tabindex="0">
-          <div class="course-cert-icon icon-coursera">
-            <img src="logos/Coursera.png" alt="Coursera logo" />
-          </div>
-          <div class="course-cert-issuer">Coursera</div>
-          <div class="course-cert-name">Python for Everybody</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Technical Skills -->
-    <div class="section-heading">Technical Skills</div>
-    <div class="grid grid-3">
-      <div class="card">
-        <div class="card-label">Cloud Platforms</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">Microsoft Azure</span>
-          <span class="tag tag-green">AWS</span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-label">DevOps Tools</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">Azure DevOps</span>
-          <span class="tag tag-green">Azure Pipelines</span>
-          <span class="tag tag-green">Azure Artifacts</span>
-          <span class="tag tag-green">GitHub</span>
-          <span class="tag tag-green">GIT</span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-label">Scripting Languages</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">PowerShell</span>
-          <span class="tag tag-green">Bash</span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-label">Containerization</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">Docker</span>
-          <span class="tag tag-green">Azure Kubernetes Service</span>
-          <span class="tag tag-green">Azure Container Registry</span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-label">Version Control</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">GitHub</span>
-          <span class="tag tag-green">Azure Repos</span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-label">Security Tools</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">Prisma Cloud</span>
-          <span class="tag tag-green">Qualys</span>
-          <span class="tag tag-green">CloudGuard</span>
-          <span class="tag tag-green">CheckMarx</span>
-          <span class="tag tag-green">CyberInt</span>
-          <span class="tag tag-green">Cortex Xpanse</span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-label">Operating Systems</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">Windows Server</span>
-          <span class="tag tag-green">Linux — Ubuntu</span>
-          <span class="tag tag-green">Azure Linux</span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-label">Visualization Tools</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">Amazon QuickSight</span>
-          <span class="tag tag-green">Power BI</span>
-        </div>
-      </div>
-      <div class="card">
-        <div class="card-label">Monitoring &amp; Logging</div>
-        <div class="tags" style="margin-top:0">
-          <span class="tag tag-green">Azure Monitor</span>
-          <span class="tag tag-green">Application Insights</span>
-          <span class="tag tag-green">Amazon CloudWatch</span>
-          <span class="tag tag-green">ELK Stack</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- What I Do -->
-    <div class="section-heading">What I Do</div>
-    <div class="grid grid-2">
-      <div class="card">
-        <div class="pillar-icon icon-blue">🔐</div>
-        <div class="card-label">Security-First Architecture</div>
-        <p>Secure-by-default cloud architectures with security controls at every stage of the SDLC and automated compliance and threat detection end-to-end.</p>
-      </div>
-      <div class="card">
-        <div class="pillar-icon icon-green">⚙️</div>
-        <div class="card-label">Cloud Infrastructure Automation</div>
-        <p>Scalable, resilient solutions on Azure and AWS using infrastructure-as-code for consistency, repeatability, and cost optimisation.</p>
-      </div>
-      <div class="card">
-        <div class="pillar-icon icon-amber">🐳</div>
-        <div class="card-label">Container &amp; Kubernetes</div>
-        <p>High-availability AKS clusters with network policies, RBAC, secure container registries, and image scanning pipelines.</p>
-      </div>
-      <div class="card">
-        <div class="pillar-icon icon-gray">📊</div>
-        <div class="card-label">Continuous Monitoring</div>
-        <p>CSPM solutions for real-time posture visibility, automated remediation, and compliance reporting across multi-cloud environments.</p>
-      </div>
-    </div>
-
-    <!-- Vision -->
-    <div class="section-heading">Vision</div>
-    <div class="grid">
-      <div class="card card-wide">
-        <div class="card-label">Driving Secure Cloud Transformation</div>
-        <ul class="vision-list">
-          <li><span class="vision-check">✓</span>Security is built in, not bolted on</li>
-          <li><span class="vision-check">✓</span>Automation accelerates delivery without compromising safety</li>
-          <li><span class="vision-check">✓</span>Organisations achieve compliance through intelligent design, not manual processes</li>
-          <li><span class="vision-check">✓</span>Cloud platforms become the foundation for trusted, resilient enterprise systems</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Footer -->
     <footer>
-      <div class="footer-quote">"Securing the cloud. Automating at scale."</div>
-      <div class="footer-links">
-        <a href="https://github.com/abdul-hubbali" target="_blank">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/abdul-hubbali" target="_blank">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          LinkedIn
-        </a>
-      </div>
+      <p>Securing the cloud. Automating at scale.</p>
+      <div><a href="https://www.linkedin.com/in/abdul-hubbali" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/abdul-hubbali" target="_blank" rel="noopener">GitHub</a></div>
     </footer>
+  </main>
 
-  </div><!-- /.page -->
+  <dialog id="dlg" aria-labelledby="dTitle">
+    <form method="dialog"><button class="close" aria-label="Close">✕</button></form>
+    <img id="dImg" alt="">
+    <p class="meta" id="dMeta"></p>
+    <h2 id="dTitle"></h2>
+    <p id="dDesc"></p>
+    <a class="btn primary" id="dLink" target="_blank" rel="noopener">View credential</a>
+  </dialog>
 
-
-  <!-- ── Cloud Platforms Modal ── -->
-  <div class="modal-overlay" id="platformsModal" role="dialog" aria-modal="true">
-    <div class="modal">
-      <div class="modal-header">
-        <div class="modal-title-group">
-          <div class="modal-title" style="font-size: 1.3rem;">Cloud Platforms</div>
-        </div>
-        <button class="modal-close" onclick="closePlatformsPopup()" aria-label="Close">✕</button>
-      </div>
-      <div class="modal-body">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem 0;">
-          <div style="text-align: center;">
-            <div style="width: 140px; height: 140px; margin: 0 auto; display: flex; align-items: center; justify-content: center; background: rgba(27, 82, 196, 0.08); border: 2px solid rgba(27, 82, 196, 0.3); border-radius: 12px;">
-              <img src="logos/aws.png" alt="Amazon AWS" style="width: 100px; height: 100px; object-fit: contain;">
-            </div>
-          </div>
-          <div style="text-align: center;">
-            <div style="width: 140px; height: 140px; margin: 0 auto; display: flex; align-items: center; justify-content: center; background: rgba(27, 82, 196, 0.08); border: 2px solid rgba(27, 82, 196, 0.3); border-radius: 12px;">
-              <img src="logos/azure.png" alt="Microsoft Azure" style="width: 100px; height: 100px; object-fit: contain;">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ── MS Certifications Modal ── -->
-  <div class="modal-overlay" id="certificationsModal" role="dialog" aria-modal="true">
-    <div class="modal">
-      <div class="modal-header">
-        <div class="modal-title-group">
-          <div class="modal-title" style="font-size: 1.3rem;">Microsoft Certifications</div>
-        </div>
-        <button class="modal-close" onclick="closeCertificationsPopup()" aria-label="Close">✕</button>
-      </div>
-      <div class="modal-body">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem 0;">
-          <div style="text-align: center;">
-            <div style="width: 140px; height: 140px; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; background: rgba(27, 82, 196, 0.08); border: 2px solid rgba(27, 82, 196, 0.3); border-radius: 12px;">
-              <img src="logos/microsoft-certified-associate-badge.svg" alt="AZ-104" style="width: 120px; height: 120px; object-fit: contain;">
-            </div>
-          </div>
-          <div style="text-align: center;">
-            <div style="width: 140px; height: 140px; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; background: rgba(27, 82, 196, 0.08); border: 2px solid rgba(27, 82, 196, 0.3); border-radius: 12px;">
-              <img src="logos/microsoft-certified-expert-badge.svg" alt="AZ-400" style="width: 120px; height: 120px; object-fit: contain;">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ── Course Certificate Modal ── -->
-  <div class="modal-overlay" id="courseCertModal" role="dialog" aria-modal="true" aria-labelledby="courseCertModalTitle">
-    <div class="modal">
-      <div class="modal-header">
-        <div class="modal-badge">
-          <div id="courseCertModalBadge" style="width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 10px;"></div>
-        </div>
-        <div class="modal-title-group">
-          <div class="modal-issuer" id="courseCertModalIssuer">—</div>
-          <div class="modal-title" id="courseCertModalTitle">—</div>
-        </div>
-        <button class="modal-close" onclick="closeCourseCertModal()" aria-label="Close">✕</button>
-      </div>
-      <div class="modal-body">
-        <div class="modal-credential-preview">
-          <div class="credential-badge-large" id="courseCertBadgeLarge" style="width: 120px; height: 120px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: var(--faint); border: 1px solid var(--border);"></div>
-          <div class="credential-details">
-            <div class="credential-meta">
-              <span class="credential-org" id="courseCertOrg">—</span>
-              <span class="credential-dot">·</span>
-              <span class="credential-type">Course Certificate</span>
-            </div>
-            <div class="credential-name" id="courseCertName">—</div>
-            <p class="credential-desc" id="courseCertDesc"></p>
-            <a class="credential-btn" id="courseCertBtn" href="#" target="_blank" rel="noopener">
-              View Certificate
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <span class="modal-cert-id" id="courseCertId"></span>
-        <a class="modal-open-link" id="courseCertOpenLink" href="#" target="_blank" rel="noopener">
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- ── Credential Modal ── -->
-  <div class="modal-overlay" id="certModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal">
-      <div class="modal-header">
-        <div class="modal-badge">
-          <img id="modalBadgeImg" src="" alt="Certification badge" />
-        </div>
-        <div class="modal-title-group">
-          <div class="modal-issuer">Microsoft Certified</div>
-          <div class="modal-title" id="modalTitle">—</div>
-        </div>
-        <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
-      </div>
-      <div class="modal-body">
-        <div class="modal-credential-preview">
-          <div class="credential-badge-large">
-            <img id="modalBadgeLarge" src="" alt="Certification badge" />
-          </div>
-          <div class="credential-details">
-            <div class="credential-meta">
-              <span class="credential-org">Microsoft</span>
-              <span class="credential-dot">·</span>
-              <span class="credential-type">Certification</span>
-            </div>
-            <div class="credential-name" id="modalCredName">—</div>
-            <div class="credential-exam" id="modalCredExam"></div>
-            <p class="credential-desc" id="modalCredDesc"></p>
-            <a class="credential-btn" id="modalCredBtn" href="#" target="_blank" rel="noopener">
-              View Full Credential
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <span class="modal-cert-id" id="modalCertId"></span>
-        <a class="modal-open-link" id="modalOpenLink" href="#" target="_blank" rel="noopener">
-        </a>
-      </div>
-    </div>
-  </div>
-
+  <script src="vendor/hairline.min.js"></script>
   <script>
-    // ── Cert data ──
     const certs = {
       az104: {
         title: 'Azure Administrator Associate',
@@ -487,159 +190,36 @@
       }
     };
 
-    // ── Cert modal ──
-    function openCert(key) {
-      const c = certs[key];
-      const overlay = document.getElementById('certModal');
-      document.getElementById('modalTitle').textContent = c.title;
-      document.getElementById('modalCertId').textContent = c.issuer;
-      document.getElementById('modalBadgeImg').src = 'logos/Microsoft.png';
-      document.getElementById('modalBadgeLarge').src = c.badge;
-      document.getElementById('modalCredName').textContent = c.title;
-      document.getElementById('modalCredExam').textContent = c.issuer;
-      document.getElementById('modalCredDesc').textContent = c.desc;
-      document.getElementById('modalCredBtn').href = c.url;
-      document.getElementById('modalOpenLink').href = c.url;
-      overlay.classList.add('open');
-      document.body.style.overflow = 'hidden';
+
+    const dlg = document.getElementById('dlg');
+    function show(c, meta, img) {
+      dImg.src = img; dMeta.textContent = meta; dTitle.textContent = c.title;
+      dDesc.textContent = c.desc; dLink.href = c.url; dlg.showModal();
     }
-
-    function closeModal() {
-      document.getElementById('certModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    // ── Platforms modal ──
-    function openPlatformsPopup() {
-      document.getElementById('platformsModal').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closePlatformsPopup() {
-      document.getElementById('platformsModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    // ── Certifications modal ──
-    function openCertificationsPopup() {
-      document.getElementById('certificationsModal').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeCertificationsPopup() {
-      document.getElementById('certificationsModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    // ── Course cert modal ──
-    function openCourseCert(key) {
-      const c = courseCerts[key];
-      const overlay = document.getElementById('courseCertModal');
-      const badgeImg = c.issuer === 'Anthropic' ? 'logos/Anthropic.png' : 'logos/Coursera.png';
-
-      document.getElementById('courseCertModalBadge').innerHTML = `<img src="${badgeImg}" alt="${c.issuer} logo" style="width: 100%; height: 100%; object-fit: contain;" />`;
-      document.getElementById('courseCertBadgeLarge').innerHTML = `<img src="${badgeImg}" alt="${c.issuer} logo" style="width: 100%; height: 100%; object-fit: contain;" />`;
-      document.getElementById('courseCertModalIssuer').textContent = c.issuer;
-      document.getElementById('courseCertModalTitle').textContent = c.title;
-      document.getElementById('courseCertOrg').textContent = c.issuer;
-      document.getElementById('courseCertName').textContent = c.title;
-      document.getElementById('courseCertDesc').textContent = c.desc;
-      document.getElementById('courseCertBtn').href = c.url;
-      document.getElementById('courseCertOpenLink').href = c.url;
-      document.getElementById('courseCertId').textContent = c.issuer + ' Certificate';
-
-      overlay.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeCourseCertModal() {
-      document.getElementById('courseCertModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    // ── Tab switching ──
-    function switchTab(tabName) {
-      const current = document.querySelector('.cert-tab-content.active');
-      const next = document.getElementById(tabName);
-      if (current === next) return;
-
-      // Update tab buttons
-      document.querySelectorAll('.cert-tab').forEach(el => el.classList.remove('active'));
-      event.target.classList.add('active');
-
-      // Fade out current
-      current.style.opacity = '0';
-      current.style.transform = 'translateY(8px)';
-
-      setTimeout(() => {
-        current.classList.remove('active');
-        current.style.opacity = '';
-        current.style.transform = '';
-
-        next.classList.add('active');
-        next.style.opacity = '0';
-        next.style.transform = 'translateY(8px)';
-
-        // Trigger course card reveal if switching to courses
-        if (tabName === 'courses') {
-          document.querySelectorAll('.course-cert-card').forEach((el, i) => {
-            el.style.transitionDelay = `${(i % 5) * 40}ms`;
-            el.classList.add('visible');
-          });
-        }
-
-        requestAnimationFrame(() => {
-          requestAnimationFrame(() => {
-            next.style.transition = 'opacity 0.3s ease, transform 0.3s ease';
-            next.style.opacity = '1';
-            next.style.transform = 'translateY(0)';
-            setTimeout(() => { next.style.transition = ''; }, 350);
-          });
-        });
-      }, 200);
-    }
-
-    // ── Close on overlay click ──
-    ['certModal', 'courseCertModal', 'platformsModal', 'certificationsModal'].forEach(id => {
-      document.getElementById(id).addEventListener('click', function(e) {
-        if (e.target === this) {
-          this.classList.remove('open');
-          document.body.style.overflow = '';
-        }
-      });
+    document.querySelectorAll('[data-cert]').forEach(b => b.onclick = () => {
+      const c = certs[b.dataset.cert]; show(c, c.issuer + ', ' + c.id, c.badge);
     });
-
-    // ── Close on Escape ──
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') {
-        closeModal();
-        closeCourseCertModal();
-        closePlatformsPopup();
-        closeCertificationsPopup();
-      }
+    document.querySelectorAll('[data-course]').forEach(b => b.onclick = () => {
+      const c = courseCerts[b.dataset.course]; show(c, c.issuer + ' course certificate', 'logos/' + c.issuer + '.png');
     });
+    dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 
-    // ── Keyboard support for cards ──
-    document.querySelectorAll('.cert-card, .course-cert-card').forEach(card => {
-      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') card.click(); });
-    });
+    // Theme
+    const root = document.documentElement, toggle = document.getElementById('theme');
+    const label = () => toggle.textContent = root.dataset.theme === 'dark' ? 'Light' : 'Dark';
+    toggle.onclick = () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+      label();
+    };
+    label();
 
-    // ── Scroll reveal ──
-    const io = new IntersectionObserver(
-      entries => entries.forEach(e => {
-        if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-      }),
-      { threshold: 0.06 }
-    );
-    document.querySelectorAll('.card, .cert-card').forEach((el, i) => {
-      el.style.transitionDelay = `${(i % 4) * 55}ms`;
-      io.observe(el);
-    });
-    document.querySelectorAll('.course-cert-card').forEach((el, i) => {
-      el.style.transitionDelay = `${(i % 5) * 40}ms`;
-    });
+    // Figures (Hairline). The page still works if the script is missing.
+    if (window.Hairline) document.querySelectorAll('[data-figure]').forEach(el =>
+      Hairline[el.dataset.figure](el, { label: el.dataset.label, play: el.hasAttribute('data-play') }));
 
-    // ── Loading screen — hello word cloud ──
+    // Hello screen: once per visit, about 1.5s, any click or key skips it
+    if (root.classList.contains('intro')) {
     const hellos = [
       { word: 'Hello',         size: 72, weight: 900 },
       { word: 'Hola',          size: 48, weight: 700 },
@@ -673,71 +253,42 @@
       { word: 'ආයුබෝවන්',       size: 26, weight: 400 }, // Sinhala
     ];
 
-    const cloud = document.getElementById('helloCloud');
-    const placed = [];
 
-    function overlaps(a, b) {
-      const pad = 12;
-      return !(a.x + a.w + pad < b.x || b.x + b.w + pad < a.x ||
-               a.y + a.h + pad < b.y || b.y + b.h + pad < a.y);
-    }
-
-    hellos.forEach(({ word, size, weight }) => {
-      const el = document.createElement('span');
-      el.textContent = word;
-      el.className = 'hello-item';
-      el.style.cssText = `font-size:${size}px; font-weight:${weight}; opacity:0;`;
-      cloud.appendChild(el);
-
-      const w = el.offsetWidth || size * word.length * 0.6;
-      const h = el.offsetHeight || size * 1.2;
-      const maxX = cloud.offsetWidth  - w - 10;
-      const maxY = cloud.offsetHeight - h - 10;
-
-      let x, y, tries = 0, ok = false;
-      while (tries++ < 120 && !ok) {
-        x = Math.max(4, Math.random() * maxX);
-        y = Math.max(4, Math.random() * maxY);
-        const box = { x, y, w, h };
-        ok = placed.every(p => !overlaps(p, box));
+      const hello = document.getElementById('hello');
+      // Scatter the words at their own sizes; shrink everything and retry if they don't all fit
+      for (let scale = Math.max(.45, Math.min(1, innerWidth / 1200)); scale > .2; scale *= .9) {
+        hello.textContent = '';
+        const placed = [];
+        const fits = hellos.every(({ word, size, weight }) => {
+          const s = document.createElement('span');
+          s.textContent = word;
+          s.style.fontSize = size * scale + 'px';
+          s.style.opacity = 0;
+          s.style.color = weight === 900 ? 'var(--accent)' : weight === 700 ? 'var(--text)' : 'var(--muted)';
+          s.style.animationDelay = Math.random() * 500 + 'ms';
+          hello.appendChild(s);
+          const w = s.offsetWidth, h = s.offsetHeight;
+          for (let t = 0; t < 300; t++) {
+            const x = 12 + Math.random() * (hello.clientWidth - w - 24);
+            const y = 12 + Math.random() * (hello.clientHeight - h - 24);
+            if (placed.every(p => x + w + 8 < p.x || p.x + p.w + 8 < x || y + h + 4 < p.y || p.y + p.h + 4 < y)) {
+              placed.push({ x, y, w, h });
+              s.style.left = x + 'px'; s.style.top = y + 'px';
+              return true;
+            }
+          }
+          return false;
+        });
+        if (fits) break;
       }
-      placed.push({ x, y, w, h });
-
-      el.style.left = x + 'px';
-      el.style.top  = y + 'px';
-
-      // staggered fade in
-      const delay = Math.random() * 600;
-      setTimeout(() => {
-        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-        el.style.opacity = weight === 900 ? '1' : weight === 700 ? '0.7' : '0.4';
-        el.style.transform = 'translateY(0)';
-      }, delay);
-    });
-
-    window.addEventListener('load', () => {
-      setTimeout(() => {
-        clearInterval(helloInterval);
-        document.getElementById('loadingScreen').style.display = 'none';
-      }, 3100);
-    });
-    // ── Theme toggle ──
-    const toggleBtn  = document.getElementById('themeToggle');
-    const themeIcon  = document.getElementById('themeIcon');
-    const savedTheme = localStorage.getItem('theme') || 'light';
-
-    if (savedTheme === 'dark') {
-      document.documentElement.setAttribute('data-theme', 'dark');
-      themeIcon.textContent = '☀️';
+      const done = () => {
+        root.classList.remove('intro');
+        try { sessionStorage.setItem('hello', '1'); } catch (e) {}
+      };
+      setTimeout(done, 1800);
+      addEventListener('pointerdown', done, { once: true });
+      addEventListener('keydown', done, { once: true });
     }
-
-    toggleBtn.addEventListener('click', () => {
-      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-      document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
-      themeIcon.textContent = isDark ? '🌙' : '☀️';
-      localStorage.setItem('theme', isDark ? 'light' : 'dark');
-    });
   </script>
-
 </body>
 </html>
