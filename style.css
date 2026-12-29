@@ -14,7 +14,6 @@
   --hairline-lo:color-mix(in srgb,var(--muted) 50%,var(--bg));
   aspect-ratio:5/4;width:100%;
 }
-html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font:400 16px/1.6 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1120px;margin:0 auto;padding:0 32px}
 a{color:inherit;text-underline-offset:4px}
@@ -47,6 +46,14 @@ ul{list-style:none}
 .focus{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-top:32px}
 .focus li{padding:8px 0;border-top:1px solid var(--line);font-size:14px}
 
+.jobs li{font-size:20px;padding:16px 0;border-top:1px solid var(--line)}
+.jobs li:first-child{border-top:0;padding-top:0}
+.jobs li{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 16px}
+.jobs{--line-fill:1;position:relative;padding-left:24px}
+.jobs::before,.jobs::after{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--line)}
+.jobs::after{background:var(--accent);transform:scaleY(var(--line-fill));transform-origin:top}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
 .certs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:48px}
 .cert{display:flex;align-items:center;gap:20px;text-align:left;padding:24px;background:var(--card);border:1px solid var(--line);border-radius:14px;transition:border-color .16s}
 .cert:hover{border-color:var(--accent)}
@@ -77,6 +84,7 @@ dialog::backdrop{background:#05070db3}
 dialog form{float:right}
 .close{width:32px;height:32px}
 dialog img{width:88px;height:88px;object-fit:contain;margin-bottom:20px;background:#fff;border-radius:12px;padding:8px}
+dialog img[src$="Anthropic.png"]{background:#111827;padding:16px}
 dialog h2{margin:4px 0 12px}
 dialog #dDesc{color:var(--soft);margin-bottom:24px}
 
@@ -95,4 +103,3 @@ dialog #dDesc{color:var(--soft);margin-bottom:24px}
   .certs,.work,.focus,.skills>div{grid-template-columns:1fr}
   .vision li{font-size:20px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
